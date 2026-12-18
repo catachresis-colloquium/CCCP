@@ -1,0 +1,7 @@
+= Language rulings 18/12/2026 (Jonathan)
+
+* Ruby: fun/friendliness only (poetry, cute images), never security-critical or weight-bearing; adapters sole-purpose exception any language.
+* Nix: not proprietary; ban relaxed, Guix first, Nix second. Ansible removed almost everywhere favour Guix/Nix; temporary named exception infrastructure-automation, permanent subject-matter in hybrid-automation-router.
+* Adapter exception: host-required single files (Sublime universal LSP, Nautilus cloud-sync-tuner, Ansible callback) named, serpent note, not estate code; typesnake/proven bindings likewise. OpenTofu accepted Go exception.
+* Handover: ReScript/V ecosystems move to stuff-of-awe bounded area (approval granted 18/12/2026), allowable there + adapters, banned elsewhere; AffineScript/Zig priority.
+Canonical policy remains metadatastician/standards LANGUAGE-POLICY; update it to match.
